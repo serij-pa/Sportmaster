@@ -13,4 +13,15 @@
     border-radius: 10px;
 }
 
+.left-margin {}
 
+.imageUser {}
+
+@media (max-width: 767px) {
+    .left-margin {
+        display: none;
+    }
+    .imageUser {
+        width: 100px;
+    }
+}
